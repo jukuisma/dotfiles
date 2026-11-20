@@ -39,13 +39,14 @@ if status is-interactive
     abbr --add c clear
     abbr --add clipnt wl-copy -c
     abbr --add connect-xm5 bluetoothctl connect $XM5_UUID
-    abbr --add disconnect-xm5 bluetoothctl disconnect $XM5_UUID
-    abbr --add rtop radeontop -c
-    abbr --add j sudo journalctl
-    abbr --add s sudo systemctl
-    abbr --add od objdump -M intel -D
     abbr --add ct ctags -R \*
-    abbr --add sshp ssh -o PreferredAuthentications=password
+    abbr --add disconnect-xm5 bluetoothctl disconnect $XM5_UUID
+    abbr --add j sudo journalctl
     abbr --add logout loginctl kill-user (whoami)
+    abbr --add od objdump -M intel -D
+    abbr --add rtop radeontop -c
+    abbr --add s sudo systemctl
+    abbr --add sshp ssh -o PreferredAuthentications=password
+    abbr --add yomikira wl-copy "'読み切られてました'"
 
 end
