@@ -10,5 +10,5 @@ for i in $(find /boot/limine/kernels -type f | grep -v "$current_kernel"); do
     rm -f "$i"
 done
 
-nix-collect-garbage --delete-older-than 7d
-nixos-rebuild switch --flake /home/cc/forgejo/nix/solanum/ --impure
+nh clean all --keep 8
+nh os switch -R /home/cc/forgejo/nix/solanum/
