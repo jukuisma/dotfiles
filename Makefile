@@ -88,6 +88,8 @@ bat:
 	bat cache --build || batcat cache --build
 
 gpg:
+	mkdir -p ~/.gnupg/
+	chmod 700 ~/.gnupg/
 	cp gpg/gpg.conf ~/.gnupg/gpg.conf
 
 hypr:
