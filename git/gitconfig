@@ -1,7 +1,7 @@
 [user]
     email = juho.kuisma+github@cursorius.cc
     name = Juho Kuisma
-    signingkey = 6BE2EE1EA194647FA24168636D40070F69F62F38
+    signingkey = 6147B891E6729691CAC04FC6841EEBEECCEB1C34
 
 [push]
     default = simple
